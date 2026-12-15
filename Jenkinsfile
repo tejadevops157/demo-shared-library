@@ -3,7 +3,7 @@ pipeline {
     agent any
     tools {
         maven 'maven3.10.2'
-        jdk 'java-21'
+        jdk 'java21'
     }
     stages {
         stage ('checkout') {
